@@ -20,7 +20,7 @@ Skills do Anthropic [Skill format](https://github.com/anthropics/skills) para tr
 
 ```bash
 # clone ao lado do seu workspace
-git clone https://github.com/anderson-ufrj/cidadao-ai-skill.git /media/anderson-henrique/ARQUIVOS1/07-tools/skills/cidadao-ai-skill
+git clone https://github.com/anderson-ntlabs/cidadao-ai-skill.git /media/anderson-henrique/ARQUIVOS1/07-tools/skills/cidadao-ai-skill
 
 # linkar como user-level skills (persistem entre projetos)
 mkdir -p ~/.claude/skills
@@ -36,7 +36,7 @@ ln -sfn /media/anderson-henrique/ARQUIVOS1/07-tools/skills/cidadao-ai-skill/cida
 ```bash
 cd cidadao.ai-backend
 mkdir -p .claude/skills
-git clone https://github.com/anderson-ufrj/cidadao-ai-skill.git .claude/skills/_cidadao-ai
+git clone https://github.com/anderson-ntlabs/cidadao-ai-skill.git .claude/skills/_cidadao-ai
 # .gitignore: .claude/skills/_cidadao-ai/
 ```
 
@@ -48,7 +48,7 @@ cd /media/anderson-henrique/ARQUIVOS1/07-tools/skills/cidadao-ai-skill && git pu
 
 ## Manutenção
 
-- Owner: [@anderson-ufrj](https://github.com/anderson-ufrj)
+- Owner: [@anderson-ntlabs](https://github.com/anderson-ntlabs)
 - Reports/PRs: bem-vindos
 - Conteúdo derivado de `cidadao.ai-backend/CLAUDE.md` e `.claude/rules/cidadao-ai.md`
 

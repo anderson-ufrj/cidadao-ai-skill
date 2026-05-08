@@ -108,7 +108,7 @@ JWT_SECRET_KEY=test SECRET_KEY=test pytest tests/ -v --cov=src --cov-report=term
 
 ## GitHub
 
-- Repo: `anderson-ufrj/cidadao.ai-backend`
+- Repo: `anderson-ntlabs/cidadao.ai-backend`
 - Default branch: `main`
 - 8 repos relacionados na org/usuário: backend, frontend, dashboard, hub, models, docs, technical-docs, presentations
 

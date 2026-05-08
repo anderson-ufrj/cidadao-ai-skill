@@ -12,9 +12,9 @@ Guia para estagiários do Neural LAB e novos contribuidores. Passo a passo das p
 ### 1. Clonar repos relevantes
 ```bash
 mkdir -p ~/cidadao && cd ~/cidadao
-git clone https://github.com/anderson-ufrj/cidadao.ai-backend.git
-git clone https://github.com/anderson-ufrj/cidadao.ai-frontend.git
-git clone https://github.com/anderson-ufrj/cidadao.ai-docs.git
+git clone https://github.com/anderson-ntlabs/cidadao.ai-backend.git
+git clone https://github.com/anderson-ntlabs/cidadao.ai-frontend.git
+git clone https://github.com/anderson-ntlabs/cidadao.ai-docs.git
 ```
 
 ### 2. Backend setup
@@ -59,7 +59,7 @@ make run-dev
 ### 4. Skills (recomendado)
 ```bash
 # instalar skills do projeto
-git clone https://github.com/anderson-ufrj/cidadao-ai-skill.git ~/cidadao-ai-skill
+git clone https://github.com/anderson-ntlabs/cidadao-ai-skill.git ~/cidadao-ai-skill
 mkdir -p ~/.claude/skills
 ln -sfn ~/cidadao-ai-skill/cidadao-ai-* ~/.claude/skills/
 ```
@@ -78,7 +78,7 @@ ln -sfn ~/cidadao-ai-skill/cidadao-ai-* ~/.claude/skills/
 ## Primeira contribuição (semana 2)
 
 ### 1. Pegar tarefa
-- Issues abertas em `anderson-ufrj/cidadao.ai-backend/issues`
+- Issues abertas em `anderson-ntlabs/cidadao.ai-backend/issues`
 - Filtrar por label `good-first-issue` (se existir) ou perguntar ao orientador
 - Tarefas típicas para iniciante:
   - Aumentar cobertura de teste de um agente específico
