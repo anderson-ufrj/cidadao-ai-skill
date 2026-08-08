@@ -20,15 +20,15 @@ Skills do Anthropic [Skill format](https://github.com/anthropics/skills) para tr
 
 ```bash
 # clone ao lado do seu workspace
-git clone https://github.com/anderson-ntlabs/cidadao-ai-skill.git /media/anderson-henrique/ARQUIVOS1/07-tools/skills/cidadao-ai-skill
+git clone https://github.com/anderson-ntlabs/cidadao-ai-skill.git /media/anderson-henrique/ARQUIVOS/07-tools/skills/cidadao-ai-skill
 
 # linkar como user-level skills (persistem entre projetos)
 mkdir -p ~/.claude/skills
-ln -sfn /media/anderson-henrique/ARQUIVOS1/07-tools/skills/cidadao-ai-skill/cidadao-ai-agents       ~/.claude/skills/cidadao-ai-agents
-ln -sfn /media/anderson-henrique/ARQUIVOS1/07-tools/skills/cidadao-ai-skill/cidadao-ai-architecture ~/.claude/skills/cidadao-ai-architecture
-ln -sfn /media/anderson-henrique/ARQUIVOS1/07-tools/skills/cidadao-ai-skill/cidadao-ai-conventions  ~/.claude/skills/cidadao-ai-conventions
-ln -sfn /media/anderson-henrique/ARQUIVOS1/07-tools/skills/cidadao-ai-skill/cidadao-ai-data         ~/.claude/skills/cidadao-ai-data
-ln -sfn /media/anderson-henrique/ARQUIVOS1/07-tools/skills/cidadao-ai-skill/cidadao-ai-onboarding   ~/.claude/skills/cidadao-ai-onboarding
+ln -sfn /media/anderson-henrique/ARQUIVOS/07-tools/skills/cidadao-ai-skill/cidadao-ai-agents       ~/.claude/skills/cidadao-ai-agents
+ln -sfn /media/anderson-henrique/ARQUIVOS/07-tools/skills/cidadao-ai-skill/cidadao-ai-architecture ~/.claude/skills/cidadao-ai-architecture
+ln -sfn /media/anderson-henrique/ARQUIVOS/07-tools/skills/cidadao-ai-skill/cidadao-ai-conventions  ~/.claude/skills/cidadao-ai-conventions
+ln -sfn /media/anderson-henrique/ARQUIVOS/07-tools/skills/cidadao-ai-skill/cidadao-ai-data         ~/.claude/skills/cidadao-ai-data
+ln -sfn /media/anderson-henrique/ARQUIVOS/07-tools/skills/cidadao-ai-skill/cidadao-ai-onboarding   ~/.claude/skills/cidadao-ai-onboarding
 ```
 
 ### Para o repo Cidadão.AI especificamente
@@ -43,7 +43,7 @@ git clone https://github.com/anderson-ntlabs/cidadao-ai-skill.git .claude/skills
 ## Atualização
 
 ```bash
-cd /media/anderson-henrique/ARQUIVOS1/07-tools/skills/cidadao-ai-skill && git pull
+cd /media/anderson-henrique/ARQUIVOS/07-tools/skills/cidadao-ai-skill && git pull
 ```
 
 ## Manutenção
